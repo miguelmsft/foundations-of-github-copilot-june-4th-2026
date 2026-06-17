@@ -1,0 +1,6 @@
+node_modules/
+dist/
+review-screenshots/
+playwright-results.json
+*.log
+.DS_Store
